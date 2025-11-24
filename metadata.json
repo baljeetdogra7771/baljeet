@@ -1,0 +1,5 @@
+{
+  "name": "MarketWatch AI",
+  "description": "Real-time stock market analysis with TradingView/Zerodha watchlist import. Features 3-4 month historical news analysis powered by Gemini 2.5 Flash and Google Search Grounding.",
+  "requestFramePermissions": []
+}
